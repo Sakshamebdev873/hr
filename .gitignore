@@ -1,0 +1,16 @@
+node_modules/
+.npm/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.orchids/tmp/
+hr-frontend/node_modules/
+hr-frontend/dist/
+hr-backend/node_modules/
+.orchids
